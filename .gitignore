@@ -1,1 +1,3 @@
 old_tests/
+*.csv
+__pycache__/
